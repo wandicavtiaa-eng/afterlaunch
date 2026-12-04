@@ -1,0 +1,4466 @@
+{
+ "snapshot_date": "2026-12-04",
+ "network": "solana",
+ "tokens": [
+  {
+   "token_address": "rK6wFx7RJWhvQBQPEjJmki5fhBboGBWRJhmcFkMvrr4F",
+   "pool_address": "u3tMSJ5EdynMEiYSyiWAH9GpcbHpeUzeSQF9ZY6q4x8A",
+   "symbol": "MOON",
+   "name": "Moon Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-21",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 9639.0,
+     "trades": 80
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 7406.44,
+     "trades": 108
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 6638.33,
+     "trades": 61
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 4735.78,
+     "trades": 60
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 4075.24,
+     "trades": 34
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 3611.24,
+     "trades": 37
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 2805.84,
+     "trades": 23
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 2094.26,
+     "trades": 25
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 1593.21,
+     "trades": 23
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 1279.7,
+     "trades": 14
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 544.38,
+     "trades": 1
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 286.31,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 122.96,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 59.98,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "xfUEbqomDnLSjiQVzaV8GF5N2ecFeF15nh4F5z3xN5ZG",
+   "pool_address": "JjYEb9oyddXGsXtTD77jUPUTWxo4kii74SoNtx7GDDbV",
+   "symbol": "CAT",
+   "name": "Cat Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-18",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 59909.0,
+     "trades": 523
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 51466.24,
+     "trades": 477
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 42508.89,
+     "trades": 407
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 40313.19,
+     "trades": 582
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 37631.37,
+     "trades": 309
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 29840.37,
+     "trades": 410
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 21068.41,
+     "trades": 179
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 20140.29,
+     "trades": 200
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 14755.86,
+     "trades": 115
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 12338.51,
+     "trades": 137
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 9215.38,
+     "trades": 68
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 8682.47,
+     "trades": 87
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 6373.47,
+     "trades": 45
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 5821.2,
+     "trades": 73
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 2726.46,
+     "trades": 1
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 1435.85,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 653.75,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "ydGef3g6TjedaMHEjnMGHS9jiLWMq51Wgd75bEZH9Py5",
+   "pool_address": "yGQKBVvbnLgtia1jucLj7y9H8y7pcAJKfEnNEkhwHZYH",
+   "symbol": "DOGE2",
+   "name": "Doge2 Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-20",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 35648.0,
+     "trades": 477
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 29393.85,
+     "trades": 445
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 26856.27,
+     "trades": 395
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 23457.7,
+     "trades": 383
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 17106.8,
+     "trades": 216
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 13857.45,
+     "trades": 107
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 12998.71,
+     "trades": 216
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 10476.03,
+     "trades": 85
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 8158.67,
+     "trades": 68
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 7402.42,
+     "trades": 74
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 5582.86,
+     "trades": 86
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 2748.23,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 1293.74,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 595.02,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 236.52,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "pAGxBttCyT2CpNsTtjxptGJBsm7Rx3wXFDuWPLusxFF2",
+   "pool_address": "jDSNJx5rJPiZSkvbN28yHCeH37fUPosMUfZ8RzdDH3nU",
+   "symbol": "PEPE2",
+   "name": "Pepe2 Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-25",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 14048.0,
+     "trades": 126
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 12912.53,
+     "trades": 148
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 9541.73,
+     "trades": 130
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 7816.52,
+     "trades": 74
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 5737.82,
+     "trades": 49
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 2346.83,
+     "trades": 0
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 959.56,
+     "trades": 0
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 421.83,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 176.18,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 77.18,
+     "trades": 1
+    }
+   ]
+  },
+  {
+   "token_address": "RkpzCgdLScv1LKEUsefiMWVVkEZXszspBj6KZjhgN6uq",
+   "pool_address": "GkLFtDA23GXgwr5WTyhdDnmRYSGAim1zqxry7rUFCtma",
+   "symbol": "ROCKET",
+   "name": "Rocket Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-28",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 42073.0,
+     "trades": 313
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 35514.69,
+     "trades": 297
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 31189.78,
+     "trades": 475
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 27340.13,
+     "trades": 321
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 25261.95,
+     "trades": 300
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 19830.52,
+     "trades": 215
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 15497.13,
+     "trades": 165
+    }
+   ]
+  },
+  {
+   "token_address": "BL7e2LdkRSnD5emvhG7mrLwkft8sds3PbUjQ5ZiN1wTu",
+   "pool_address": "Y7UQhzvWnAUCoaiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2",
+   "symbol": "BANANA",
+   "name": "Banana Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-10-30",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 11291.0,
+     "trades": 107
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 10635.07,
+     "trades": 150
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 8774.77,
+     "trades": 83
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 6906.29,
+     "trades": 72
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 6322.52,
+     "trades": 67
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 5937.91,
+     "trades": 81
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 5507.21,
+     "trades": 45
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 5077.01,
+     "trades": 41
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 4215.06,
+     "trades": 44
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 3748.43,
+     "trades": 43
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 1928.87,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 938.07,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 418.1,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 174.43,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 86.71,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 43.05,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 22.46,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 11.43,
+     "trades": 1
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 5.62,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 2.4,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 1.05,
+     "trades": 1
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 0.53,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.25,
+     "trades": 1
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.12,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.05,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.02,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "uA54BsLfpudKV8WmLmSJZbYV6f3yUpMfH26Fkvxde2qk",
+   "pool_address": "uJd3qqCXaiVJCeUhuY6XPTNMj7wBNTmYKjSuqc3W6MHM",
+   "symbol": "SOLCAT",
+   "name": "Solcat Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-10-28",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 29300.0,
+     "trades": 393
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 22265.86,
+     "trades": 255
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 20758.96,
+     "trades": 252
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 14693.59,
+     "trades": 219
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 13091.68,
+     "trades": 108
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 11564.89,
+     "trades": 116
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 10521.47,
+     "trades": 135
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 9297.62,
+     "trades": 87
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 7691.94,
+     "trades": 81
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 6904.68,
+     "trades": 59
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 5351.79,
+     "trades": 76
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 2222.0,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 1094.71,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 576.3,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 291.61,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 120.53,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 48.91,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 22.81,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 11.28,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 5.3,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 2.31,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 1.18,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.52,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.25,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.12,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.05,
+     "trades": 1
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.03,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 37,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "JrswTNsZJu1KoLveejYxAVbXPNcqbRWMxDmGdRFwrT3M",
+   "pool_address": "pXntRRjsuiAY39ZeNx7xwV7aW1oATxiA5XsHNgmSi6wN",
+   "symbol": "FROG",
+   "name": "Frog Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-21",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 58629.0,
+     "trades": 634
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 49129.1,
+     "trades": 436
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 41523.38,
+     "trades": 553
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 33158.04,
+     "trades": 301
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 29884.6,
+     "trades": 287
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 28227.19,
+     "trades": 243
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 20790.11,
+     "trades": 191
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 8769.61,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 3517.37,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 1422.88,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 696.56,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 317.86,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 148.15,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 70.06,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "cMgFi5huWmLiT8933LY87Gyb9RWQjpmbTepoAyTi7vYg",
+   "pool_address": "TJ3mQEVVGwQ7kQbziP4SJD8wuW6jEihf24sNG9sdE5vq",
+   "symbol": "TURBO",
+   "name": "Turbo Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-10-25",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 32904.0,
+     "trades": 241
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 28524.94,
+     "trades": 288
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 24097.36,
+     "trades": 305
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 21248.45,
+     "trades": 271
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 15479.88,
+     "trades": 128
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 13727.62,
+     "trades": 187
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 5907.74,
+     "trades": 0
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 2537.31,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 1072.04,
+     "trades": 1
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 536.36,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 254.42,
+     "trades": 1
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 107.37,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 51.37,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 19.99,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 9.68,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 5.05,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 2.26,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 0.97,
+     "trades": 1
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 0.39,
+     "trades": 1
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 0.18,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 0.09,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 0.04,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.02,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 0.0,
+     "trades": 1
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.0,
+     "trades": 1
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 37,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 38,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 39,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 40,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "WSTo7MUMjHQAkX56v66U7ppQt9c4eccNj8TPxjqUxo4K",
+   "pool_address": "fLP7dZEAjXFw7PwcQ8qJdFtUwcruggkic2fjvmJ2CJmq",
+   "symbol": "CAPY",
+   "name": "Capy Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-15",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 46429.0,
+     "trades": 600
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 43159.54,
+     "trades": 601
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 40463.66,
+     "trades": 314
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 30045.46,
+     "trades": 375
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 22540.71,
+     "trades": 363
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 15982.13,
+     "trades": 202
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 12605.64,
+     "trades": 196
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 11301.75,
+     "trades": 94
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 9358.66,
+     "trades": 92
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 6863.04,
+     "trades": 50
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 4916.6,
+     "trades": 38
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 4128.64,
+     "trades": 30
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 2976.31,
+     "trades": 32
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 2625.74,
+     "trades": 19
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 1045.8,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 446.44,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 211.0,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 99.97,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 40.4,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 20.76,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "LpNFNrB5Zh8aZDzrPPouiuAG7AHDCfAqqi5CrhYWqdqe",
+   "pool_address": "VkydihgMxhMAV5XVhLsJe4PZ5LWV34QvK5ixw6gfZRWe",
+   "symbol": "WIF2",
+   "name": "Wif2 Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-09",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 30270.0,
+     "trades": 343
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 22763.12,
+     "trades": 202
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 16461.22,
+     "trades": 119
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 11998.15,
+     "trades": 133
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 5425.95,
+     "trades": 0
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 2702.63,
+     "trades": 0
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 1107.91,
+     "trades": 0
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 472.49,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 212.9,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 98.05,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 41.97,
+     "trades": 1
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 18.12,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 8.57,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 4.47,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 1.92,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 0.95,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 0.44,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 0.22,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 0.11,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 0.05,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 0.02,
+     "trades": 1
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "N7ckRKHowjfxAN6ejAPLimjS9fn6LcRisNu9jmvpka6i",
+   "pool_address": "jUZQ2QLCENrYDF9A5Kws7Zrbvpya3jNyrg9fRABCvmrg",
+   "symbol": "MANGO",
+   "name": "Mango Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-26",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 37473.0,
+     "trades": 282
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 31952.76,
+     "trades": 294
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 26666.26,
+     "trades": 277
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 24384.41,
+     "trades": 175
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 17726.42,
+     "trades": 280
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 15736.92,
+     "trades": 154
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 13573.56,
+     "trades": 101
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 10928.8,
+     "trades": 95
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 7854.64,
+     "trades": 90
+    }
+   ]
+  },
+  {
+   "token_address": "7vniNsA93KvXmv9qnXVg1z62HEvAcofaU8rKGL84GThs",
+   "pool_address": "gW58vzYfb2hZdGnAKU1gPGdTCjj6aQ5abZsZc2RxX3hR",
+   "symbol": "ORCA2",
+   "name": "Orca2 Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-18",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 55263.0,
+     "trades": 581
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 44829.43,
+     "trades": 567
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 36751.31,
+     "trades": 306
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 30173.69,
+     "trades": 356
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 27573.47,
+     "trades": 217
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 22061.61,
+     "trades": 158
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 18185.69,
+     "trades": 200
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 15299.34,
+     "trades": 122
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 7673.52,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 3499.55,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 1408.28,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 698.71,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 321.9,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 166.44,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 86.53,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 39.73,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 15.87,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "q5d9aQSMiJG82pCYaRc8HrHnVEgKmYD89w5VCznV6tkw",
+   "pool_address": "MjPn5cbKzLwBnnmhCsQZF8Ds9GsY2QcdQWtc9gy65LSn",
+   "symbol": "BUBBLE",
+   "name": "Bubble Coin",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-11-05",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 24623.0,
+     "trades": 205
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 19632.66,
+     "trades": 247
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 17173.34,
+     "trades": 161
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 15463.27,
+     "trades": 175
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 12255.34,
+     "trades": 96
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 10807.35,
+     "trades": 109
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 4471.27,
+     "trades": 0
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 1862.13,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 805.64,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 425.55,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 210.54,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 107.42,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 46.72,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 21.02,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 10.82,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 4.48,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 2.25,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 1.1,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 0.58,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 0.25,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 0.11,
+     "trades": 1
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 0.05,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.02,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "cDQcK5RZVqcJugkg897SQsNcQqADfZSZ3339nNtXaWAf",
+   "pool_address": "zZ9MgMBSgpvLeNZvZbYndLXu2QNk8TeLszoxmh2fXHis",
+   "symbol": "NOVA",
+   "name": "Nova Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-10-29",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 78903.0,
+     "trades": 849
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 66952.91,
+     "trades": 956
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 55142.25,
+     "trades": 566
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 48397.64,
+     "trades": 383
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 42921.54,
+     "trades": 353
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 33171.44,
+     "trades": 256
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 31926.7,
+     "trades": 378
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 24958.09,
+     "trades": 319
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 24803.86,
+     "trades": 299
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 18833.38,
+     "trades": 137
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 15294.62,
+     "trades": 140
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 11673.25,
+     "trades": 108
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 10444.92,
+     "trades": 94
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 10252.11,
+     "trades": 76
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 7680.09,
+     "trades": 115
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 7634.83,
+     "trades": 94
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 6069.07,
+     "trades": 55
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 4528.6,
+     "trades": 43
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 4126.98,
+     "trades": 51
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 3945.33,
+     "trades": 40
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 3645.19,
+     "trades": 39
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 3147.26,
+     "trades": 44
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 3054.73,
+     "trades": 21
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 2539.24,
+     "trades": 21
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 1224.87,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 545.82,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 225.65,
+     "trades": 1
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 105.6,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 57.51,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 24.7,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 11.16,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 5.18,
+     "trades": 1
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 2.27,
+     "trades": 0
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 1.02,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.41,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.22,
+     "trades": 0
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 0.1,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "HpXEDubJcmJ97gpeGG4jzaFhF47TNnX7kr91cBTiyyXX",
+   "pool_address": "iDqKMKi4r6idFbpow3CTyvC3vSsYCpxKy31Ldf7NKWib",
+   "symbol": "PULSE",
+   "name": "Pulse Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-14",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 16731.0,
+     "trades": 156
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 13117.74,
+     "trades": 119
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 12660.13,
+     "trades": 110
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 9451.09,
+     "trades": 137
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 7023.23,
+     "trades": 97
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 6492.52,
+     "trades": 53
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 6405.14,
+     "trades": 53
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 4834.7,
+     "trades": 63
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 3992.32,
+     "trades": 39
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 3284.53,
+     "trades": 24
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 2727.57,
+     "trades": 22
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 2543.87,
+     "trades": 22
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 2296.4,
+     "trades": 28
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 2040.77,
+     "trades": 14
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 1670.08,
+     "trades": 21
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 1550.41,
+     "trades": 17
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 1535.06,
+     "trades": 18
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 1183.39,
+     "trades": 13
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 1186.52,
+     "trades": 8
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 1133.42,
+     "trades": 13
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 1055.0,
+     "trades": 11
+    }
+   ]
+  },
+  {
+   "token_address": "Fv1q2LWkobUbRuFGWPAJDyoq83tjTgryy2GE57f3Vfkn",
+   "pool_address": "x4Gp3SVFbEqxr49ZKFuodMdfrkuMGLyAjaFTLJ4ceypC",
+   "symbol": "KEKIUS",
+   "name": "Kekius Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-10-26",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 74738.0,
+     "trades": 569
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 57864.7,
+     "trades": 707
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 55340.63,
+     "trades": 467
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 50528.04,
+     "trades": 826
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 41888.77,
+     "trades": 367
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 33098.56,
+     "trades": 297
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 28050.45,
+     "trades": 325
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 13055.34,
+     "trades": 0
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 7113.47,
+     "trades": 0
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 3136.15,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 1413.58,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 649.25,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 274.93,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 139.6,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 69.91,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 30.67,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 14.52,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 7.08,
+     "trades": 1
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 3.72,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 1.88,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 0.91,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 0.45,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.24,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.1,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.05,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.02,
+     "trades": 1
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.0,
+     "trades": 1
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.0,
+     "trades": 1
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 37,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 38,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    },
+    {
+     "day": 39,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "5nA1EZWQ4ghjgXjY21bcT12aoJbK2ZumkUtC77aAGDga",
+   "pool_address": "HuPJsS6QSWdGmFLkuw6iwiq36SRRcX4h1mB6YwUisNdw",
+   "symbol": "DINO",
+   "name": "Dino Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-01",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 74962.0,
+     "trades": 1175
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 62292.82,
+     "trades": 688
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 54793.08,
+     "trades": 591
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 44873.88,
+     "trades": 435
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 36036.48,
+     "trades": 280
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 27999.45,
+     "trades": 433
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 23783.37,
+     "trades": 232
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 20046.36,
+     "trades": 231
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 15222.19,
+     "trades": 169
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 13435.43,
+     "trades": 209
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 11283.55,
+     "trades": 178
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 8549.0,
+     "trades": 79
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 7859.03,
+     "trades": 102
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 7724.63,
+     "trades": 58
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 6142.53,
+     "trades": 51
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 5771.88,
+     "trades": 43
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 5343.71,
+     "trades": 58
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 4288.97,
+     "trades": 51
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 3705.19,
+     "trades": 43
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 3094.22,
+     "trades": 31
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 2954.23,
+     "trades": 24
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 2435.66,
+     "trades": 28
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 1827.58,
+     "trades": 15
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 1356.76,
+     "trades": 12
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 1265.04,
+     "trades": 16
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 1012.17,
+     "trades": 12
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 897.46,
+     "trades": 10
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 847.3,
+     "trades": 7
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 794.51,
+     "trades": 6
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 661.89,
+     "trades": 6
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 521.37,
+     "trades": 3
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 519.52,
+     "trades": 4
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 393.83,
+     "trades": 6
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 291.33,
+     "trades": 2
+    }
+   ]
+  },
+  {
+   "token_address": "M2hJsVYFPcRUCkejR6rgKtGn56JARnshApRMQ761LVQq",
+   "pool_address": "J796CUVccZT726Pc6ffsMxR1KTRr6ozczGdaBkRB9JLJ",
+   "symbol": "SLOTH",
+   "name": "Sloth Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-22",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 79226.0,
+     "trades": 593
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 63383.73,
+     "trades": 549
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 56476.91,
+     "trades": 421
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 52116.65,
+     "trades": 503
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 47722.67,
+     "trades": 372
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 35421.09,
+     "trades": 495
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 33989.6,
+     "trades": 253
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 27830.85,
+     "trades": 264
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 26922.15,
+     "trades": 260
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 22658.72,
+     "trades": 183
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 11516.58,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 5422.09,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 2820.02,
+     "trades": 1
+    }
+   ]
+  },
+  {
+   "token_address": "Ni7ktBpGaCcBNcUWFtShCChjUS2pgyDVeUR1nEEJqnts",
+   "pool_address": "5d7txbCQMDW8HjxYahMfRgSe8PPwWgCukntLge6k9M8G",
+   "symbol": "PICO",
+   "name": "Pico Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-10-28",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 29127.0,
+     "trades": 447
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 24914.15,
+     "trades": 252
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 18904.08,
+     "trades": 237
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 17141.44,
+     "trades": 226
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 13145.47,
+     "trades": 96
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 10880.49,
+     "trades": 87
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 8997.91,
+     "trades": 71
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 8728.58,
+     "trades": 123
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 7197.41,
+     "trades": 94
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 5922.24,
+     "trades": 43
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 4836.64,
+     "trades": 48
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 4321.48,
+     "trades": 47
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 4141.93,
+     "trades": 59
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 3687.31,
+     "trades": 35
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 3399.93,
+     "trades": 24
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 2932.91,
+     "trades": 30
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 2395.19,
+     "trades": 19
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 2282.2,
+     "trades": 22
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 2074.52,
+     "trades": 18
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 1931.62,
+     "trades": 29
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 1942.22,
+     "trades": 21
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 1699.03,
+     "trades": 14
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 1503.27,
+     "trades": 16
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 1472.88,
+     "trades": 13
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 1120.78,
+     "trades": 9
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 934.57,
+     "trades": 14
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 937.91,
+     "trades": 10
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 882.78,
+     "trades": 9
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 654.01,
+     "trades": 6
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 574.27,
+     "trades": 5
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 492.93,
+     "trades": 4
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 442.12,
+     "trades": 5
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 181.07,
+     "trades": 1
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 75.8,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 34.63,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 15.85,
+     "trades": 0
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 8.07,
+     "trades": 0
+    },
+    {
+     "day": 37,
+     "liquidity_usd": 3.33,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "nKKdJwZzku79qsT4Jxi9mx9GAnMvGqvkSYAdhJhTRV5h",
+   "pool_address": "syr6SZpJmyQWYMe1xrwo6oWhjmPw5sbSEUuEYJMvKNcd",
+   "symbol": "GIGA",
+   "name": "Giga Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-09",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 25328.0,
+     "trades": 339
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 23434.17,
+     "trades": 250
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 18166.74,
+     "trades": 242
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 16524.2,
+     "trades": 148
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 16655.94,
+     "trades": 167
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 12923.02,
+     "trades": 134
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 9724.25,
+     "trades": 160
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 7534.97,
+     "trades": 54
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 6589.09,
+     "trades": 57
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 5602.18,
+     "trades": 56
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 2342.7,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 1046.52,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 495.85,
+     "trades": 1
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 209.6,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 101.98,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 52.86,
+     "trades": 1
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 29.22,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 14.7,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 8.15,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 4.35,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 2.41,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 1.24,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 0.62,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 0.26,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.14,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.07,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "ot77MQyL9Rruqx9ikA5ad1giBVPoEhpATgkVxE6z79q8",
+   "pool_address": "eoRPUMs9GJi6GcffofKrm2wwjyLEafZDpSKi4szsGYR8",
+   "symbol": "LOFI",
+   "name": "Lofi Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-20",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 73614.0,
+     "trades": 598
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 72099.15,
+     "trades": 1132
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 65398.87,
+     "trades": 1066
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 64676.01,
+     "trades": 670
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 65050.89,
+     "trades": 465
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 63980.15,
+     "trades": 760
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 62322.7,
+     "trades": 923
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 52059.24,
+     "trades": 460
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 47540.82,
+     "trades": 431
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 44403.92,
+     "trades": 470
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 33863.49,
+     "trades": 439
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 25703.86,
+     "trades": 253
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 12132.03,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 6704.66,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 3197.04,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "dh5YWZQ4YwdBQBHr7zdko8FpZ13wx1G3XQRACw3ctnpi",
+   "pool_address": "TFMGToMJu5dQ8Zkz4CFta3S5yWxKrwLM6cW1QDKdsLpg",
+   "symbol": "MOMO",
+   "name": "Momo Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-13",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 75481.0,
+     "trades": 679
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 57152.19,
+     "trades": 937
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 47750.46,
+     "trades": 525
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 46056.41,
+     "trades": 444
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 36138.07,
+     "trades": 260
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 27382.09,
+     "trades": 448
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 21803.01,
+     "trades": 160
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 18433.42,
+     "trades": 157
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 17421.79,
+     "trades": 188
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 15870.3,
+     "trades": 219
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 6638.77,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 2847.86,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 1424.19,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 670.6,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 280.78,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 139.5,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 71.99,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 36.79,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 20.14,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 8.55,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 3.62,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 1.7,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "w86BtkLunmf3EvwMA6nGPSZ4kLHuC2SwVcpcG7W7ts98",
+   "pool_address": "14vrF9DuSQkhi6eeHu525DziVt96zwvtN83W4BdUuoSY",
+   "symbol": "ZAZA",
+   "name": "Zaza Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-13",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 70807.0,
+     "trades": 791
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 70835.44,
+     "trades": 580
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 66285.33,
+     "trades": 535
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 51613.26,
+     "trades": 833
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 45637.34,
+     "trades": 395
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 33798.58,
+     "trades": 279
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 28377.09,
+     "trades": 335
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 22514.46,
+     "trades": 240
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 22458.62,
+     "trades": 314
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 10049.2,
+     "trades": 0
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 4854.61,
+     "trades": 0
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 2509.65,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 1256.15,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 615.79,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 261.9,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 118.56,
+     "trades": 1
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 61.07,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 26.91,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 14.0,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 6.02,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 2.55,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 1.11,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "snPXbsYPdZMRJC2MfF2ztrJ4tXaPreFB7GjGJbusp4qF",
+   "pool_address": "dwtRPvwCCGeMtpmPe2nmPddAdDvtyYbLCY364FfF2aX1",
+   "symbol": "TACO",
+   "name": "Taco Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-27",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 60165.0,
+     "trades": 524
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 47208.95,
+     "trades": 629
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 38407.34,
+     "trades": 611
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 34765.47,
+     "trades": 415
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 29524.15,
+     "trades": 455
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 24019.07,
+     "trades": 316
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 23463.17,
+     "trades": 212
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 22397.6,
+     "trades": 160
+    }
+   ]
+  },
+  {
+   "token_address": "5cz6NfgzXn2UiBfyUB47NEDTmcoobHjKLG74SdcvYA4Q",
+   "pool_address": "1U6KujhfXD72EBhK6Xw8LsSXYzjH6ibRCQyRQCV3HVWH",
+   "symbol": "YETI",
+   "name": "Yeti Coin",
+   "launchpad": "LetsBonk",
+   "launch_date": "2026-11-07",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 36406.0,
+     "trades": 292
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 30217.16,
+     "trades": 243
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 29383.73,
+     "trades": 409
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 27275.98,
+     "trades": 396
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 24005.58,
+     "trades": 364
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 22282.58,
+     "trades": 208
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 18469.4,
+     "trades": 133
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 17282.46,
+     "trades": 155
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 15027.86,
+     "trades": 128
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 13370.8,
+     "trades": 122
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 11155.83,
+     "trades": 89
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 9372.72,
+     "trades": 112
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 4051.73,
+     "trades": 1
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 2108.39,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 955.43,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 402.58,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 207.97,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 94.28,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 47.65,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 21.22,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 9.72,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 4.01,
+     "trades": 1
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 2.21,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 1.02,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 0.49,
+     "trades": 0
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 0.2,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 0.09,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 0.04,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "X3CJSAgfkmS3SyyNmG4pXJzQ2NusLLJvYwmk7xF9LpVr",
+   "pool_address": "uMJoTfi6DVEuTpYqaxQu4ZsB5LnZS9rwayd2CDyvDv4G",
+   "symbol": "BONK2",
+   "name": "Bonk2 Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-14",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 50200.0,
+     "trades": 477
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 40399.23,
+     "trades": 596
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 38339.33,
+     "trades": 411
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 37329.14,
+     "trades": 575
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 32498.85,
+     "trades": 236
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 31013.39,
+     "trades": 293
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 25689.76,
+     "trades": 280
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 25711.57,
+     "trades": 243
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 23315.05,
+     "trades": 168
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 18739.19,
+     "trades": 195
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 19252.42,
+     "trades": 250
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 8644.41,
+     "trades": 0
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 4203.27,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 1929.31,
+     "trades": 0
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 973.92,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 486.16,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 250.39,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 110.77,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 56.03,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 30.96,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 14.24,
+     "trades": 1
+    }
+   ]
+  },
+  {
+   "token_address": "FkEJiTZ2xrrk1X9iCft1FHftLnniJUzRwPWHEWLkaugS",
+   "pool_address": "e71ZjvvQciffKLk7X5NJhMxJHinziLDAaqGz4twttfSj",
+   "symbol": "PUDGY2",
+   "name": "Pudgy2 Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-26",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 74827.0,
+     "trades": 1168
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 64586.52,
+     "trades": 721
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 57618.73,
+     "trades": 430
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 54890.35,
+     "trades": 553
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 48691.19,
+     "trades": 497
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 44621.68,
+     "trades": 351
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 37248.67,
+     "trades": 554
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 28691.11,
+     "trades": 223
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 28122.24,
+     "trades": 361
+    }
+   ]
+  },
+  {
+   "token_address": "1zMqvaD2k1hoGFmyPL97RZeLB5u3LKWoafaNUyk9NzYP",
+   "pool_address": "qDBtS2FFo9Eo2eZB8Qnis3RyhHrbg4f4j7iv24m8TVR8",
+   "symbol": "SNAIL",
+   "name": "Snail Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-08",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 104228.0,
+     "trades": 1463
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 80224.5,
+     "trades": 959
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 81478.28,
+     "trades": 685
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 75388.88,
+     "trades": 601
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 64709.57,
+     "trades": 563
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 60871.61,
+     "trades": 450
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 52509.11,
+     "trades": 713
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 49677.53,
+     "trades": 594
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 44409.12,
+     "trades": 376
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 40792.88,
+     "trades": 300
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 41347.09,
+     "trades": 531
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 34107.57,
+     "trades": 364
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 34449.64,
+     "trades": 322
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 30728.71,
+     "trades": 477
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 28872.59,
+     "trades": 263
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 25822.18,
+     "trades": 371
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 24596.01,
+     "trades": 264
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 24732.93,
+     "trades": 177
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 21225.92,
+     "trades": 161
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 22029.86,
+     "trades": 170
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 17908.5,
+     "trades": 206
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 18586.75,
+     "trades": 287
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 16518.47,
+     "trades": 135
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 15252.85,
+     "trades": 124
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 14950.1,
+     "trades": 157
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 13192.04,
+     "trades": 134
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 10077.44,
+     "trades": 85
+    }
+   ]
+  },
+  {
+   "token_address": "iytB89mo4wB7TeXtdkVCgRrPg2xkyvoz9XY8yTV35HiM",
+   "pool_address": "1nxkarpdodFjxNaammg7UjoGXPjkiRAvuczg41iBZwXw",
+   "symbol": "OTTER",
+   "name": "Otter Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-12",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 77180.0,
+     "trades": 664
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 63282.44,
+     "trades": 1041
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 55690.01,
+     "trades": 547
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 52145.93,
+     "trades": 557
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 52840.28,
+     "trades": 482
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 44463.78,
+     "trades": 445
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 41462.99,
+     "trades": 327
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 42876.89,
+     "trades": 462
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 34616.41,
+     "trades": 260
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 33045.14,
+     "trades": 419
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 25317.76,
+     "trades": 367
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 23362.94,
+     "trades": 171
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 12593.76,
+     "trades": 0
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 6527.39,
+     "trades": 1
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 3034.29,
+     "trades": 0
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 1651.3,
+     "trades": 0
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 783.88,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 342.72,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 151.03,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 84.08,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 36.46,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 17.54,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 8.39,
+     "trades": 1
+    }
+   ]
+  },
+  {
+   "token_address": "qPcXedjnTkpzvbKywUt1a72RA4j4DJqsBKkHAv4msKEq",
+   "pool_address": "b3PuV7gxkpcxFpicRGZsstmKmj4RRTskMc41pHDgxrxx",
+   "symbol": "MELON",
+   "name": "Melon Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-10-28",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 36679.0,
+     "trades": 555
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 33002.66,
+     "trades": 239
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 25631.44,
+     "trades": 229
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 22430.44,
+     "trades": 231
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 22119.82,
+     "trades": 172
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 19627.63,
+     "trades": 196
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 18545.97,
+     "trades": 199
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 17025.93,
+     "trades": 253
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 15854.08,
+     "trades": 187
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 14338.85,
+     "trades": 126
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 14736.74,
+     "trades": 229
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 12154.78,
+     "trades": 115
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 11370.94,
+     "trades": 101
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 10942.71,
+     "trades": 90
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 9021.91,
+     "trades": 71
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 9307.7,
+     "trades": 91
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 4906.71,
+     "trades": 0
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 2676.81,
+     "trades": 0
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 1373.65,
+     "trades": 0
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 755.78,
+     "trades": 0
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 407.62,
+     "trades": 0
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 196.89,
+     "trades": 0
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 96.19,
+     "trades": 0
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 40.41,
+     "trades": 0
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 19.63,
+     "trades": 1
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 10.59,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 4.72,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 2.46,
+     "trades": 0
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 1.18,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 0.67,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 0.29,
+     "trades": 1
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 0.16,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 0.08,
+     "trades": 0
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 0.05,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 0.02,
+     "trades": 0
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 0.01,
+     "trades": 0
+    },
+    {
+     "day": 37,
+     "liquidity_usd": 0.0,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "hSUM2Rk8b1iog5qpe3mw5PZ7KskLf6KqVRSuj2XBbF9p",
+   "pool_address": "SstwbKhALkysxoiQ1cxcA831dfSbc6LEppzoPETziwZA",
+   "symbol": "KIWI",
+   "name": "Kiwi Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-10-31",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 44563.0,
+     "trades": 335
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 42744.45,
+     "trades": 354
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 39115.69,
+     "trades": 320
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 40353.19,
+     "trades": 543
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 38459.08,
+     "trades": 520
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 34842.51,
+     "trades": 369
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 31981.63,
+     "trades": 299
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 26664.67,
+     "trades": 228
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 21486.14,
+     "trades": 250
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 16690.19,
+     "trades": 152
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 15810.08,
+     "trades": 149
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 13636.28,
+     "trades": 159
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 11235.88,
+     "trades": 171
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 10152.0,
+     "trades": 98
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 8002.34,
+     "trades": 103
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 6843.57,
+     "trades": 88
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 6655.99,
+     "trades": 47
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 6605.47,
+     "trades": 108
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 6270.13,
+     "trades": 47
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 5855.19,
+     "trades": 42
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 5580.18,
+     "trades": 41
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 5726.67,
+     "trades": 55
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 4819.05,
+     "trades": 38
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 4179.14,
+     "trades": 43
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 3238.14,
+     "trades": 42
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 2933.68,
+     "trades": 39
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 3019.94,
+     "trades": 49
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 2358.17,
+     "trades": 19
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 2367.41,
+     "trades": 34
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 2160.58,
+     "trades": 15
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 2114.96,
+     "trades": 15
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 2053.59,
+     "trades": 21
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 1756.12,
+     "trades": 27
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 1728.35,
+     "trades": 16
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 1427.81,
+     "trades": 15
+    }
+   ]
+  },
+  {
+   "token_address": "bDHoyh5o5z2wZh2ueeSreE3cHbzbXirAQSFzreowK9WZ",
+   "pool_address": "Z6SQZ1jGwtgkBqZ9VBCddjxApoXP3FqYF5HQF3jEasQR",
+   "symbol": "PANDA2",
+   "name": "Panda2 Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-18",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 39116.0,
+     "trades": 503
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 38939.77,
+     "trades": 522
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 38383.14,
+     "trades": 299
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 39255.63,
+     "trades": 405
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 35956.45,
+     "trades": 549
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 28405.54,
+     "trades": 286
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 24284.11,
+     "trades": 215
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 19196.89,
+     "trades": 145
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 16341.59,
+     "trades": 149
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 13855.76,
+     "trades": 131
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 11975.45,
+     "trades": 127
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 9148.62,
+     "trades": 117
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 8865.09,
+     "trades": 69
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 7092.71,
+     "trades": 54
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 6324.81,
+     "trades": 74
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 5796.79,
+     "trades": 53
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 5782.07,
+     "trades": 81
+    }
+   ]
+  },
+  {
+   "token_address": "6KfybTHD1nps1da8a1RiEmtMTQ7AUieHHwbUdQgJkSqE",
+   "pool_address": "TcscXCQccXHLdPrnSp9wxj8pFVsmB7EZSsNtcgmkn4BR",
+   "symbol": "ROBO",
+   "name": "Robo Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-10-29",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 74591.0,
+     "trades": 571
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 57713.55,
+     "trades": 845
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 59606.27,
+     "trades": 727
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 57793.81,
+     "trades": 547
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 50147.0,
+     "trades": 468
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 50809.2,
+     "trades": 634
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 52535.5,
+     "trades": 568
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 52042.14,
+     "trades": 421
+    },
+    {
+     "day": 8,
+     "liquidity_usd": 52568.86,
+     "trades": 402
+    },
+    {
+     "day": 9,
+     "liquidity_usd": 46540.88,
+     "trades": 460
+    },
+    {
+     "day": 10,
+     "liquidity_usd": 39138.36,
+     "trades": 539
+    },
+    {
+     "day": 11,
+     "liquidity_usd": 36420.73,
+     "trades": 322
+    },
+    {
+     "day": 12,
+     "liquidity_usd": 31987.5,
+     "trades": 463
+    },
+    {
+     "day": 13,
+     "liquidity_usd": 30419.76,
+     "trades": 283
+    },
+    {
+     "day": 14,
+     "liquidity_usd": 28691.47,
+     "trades": 360
+    },
+    {
+     "day": 15,
+     "liquidity_usd": 22903.83,
+     "trades": 323
+    },
+    {
+     "day": 16,
+     "liquidity_usd": 20742.33,
+     "trades": 289
+    },
+    {
+     "day": 17,
+     "liquidity_usd": 16780.74,
+     "trades": 165
+    },
+    {
+     "day": 18,
+     "liquidity_usd": 14695.27,
+     "trades": 132
+    },
+    {
+     "day": 19,
+     "liquidity_usd": 14808.48,
+     "trades": 117
+    },
+    {
+     "day": 20,
+     "liquidity_usd": 15206.59,
+     "trades": 140
+    },
+    {
+     "day": 21,
+     "liquidity_usd": 13596.58,
+     "trades": 175
+    },
+    {
+     "day": 22,
+     "liquidity_usd": 11926.97,
+     "trades": 111
+    },
+    {
+     "day": 23,
+     "liquidity_usd": 11649.43,
+     "trades": 115
+    },
+    {
+     "day": 24,
+     "liquidity_usd": 9428.98,
+     "trades": 70
+    },
+    {
+     "day": 25,
+     "liquidity_usd": 4817.91,
+     "trades": 0
+    },
+    {
+     "day": 26,
+     "liquidity_usd": 2101.04,
+     "trades": 0
+    },
+    {
+     "day": 27,
+     "liquidity_usd": 1174.42,
+     "trades": 1
+    },
+    {
+     "day": 28,
+     "liquidity_usd": 601.71,
+     "trades": 0
+    },
+    {
+     "day": 29,
+     "liquidity_usd": 309.13,
+     "trades": 0
+    },
+    {
+     "day": 30,
+     "liquidity_usd": 154.87,
+     "trades": 0
+    },
+    {
+     "day": 31,
+     "liquidity_usd": 80.63,
+     "trades": 0
+    },
+    {
+     "day": 32,
+     "liquidity_usd": 43.4,
+     "trades": 1
+    },
+    {
+     "day": 33,
+     "liquidity_usd": 20.67,
+     "trades": 0
+    },
+    {
+     "day": 34,
+     "liquidity_usd": 10.03,
+     "trades": 1
+    },
+    {
+     "day": 35,
+     "liquidity_usd": 4.79,
+     "trades": 0
+    },
+    {
+     "day": 36,
+     "liquidity_usd": 2.2,
+     "trades": 0
+    }
+   ]
+  },
+  {
+   "token_address": "taKD3sfZamFgBk3QGi1B6JrSPjSSeDa1pn56cKovcePP",
+   "pool_address": "uJFfDWSd1HCTZ7c5ZKN8tZHybusdHmVRdXrGqNrWkWze",
+   "symbol": "FLIP",
+   "name": "Flip Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-28",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 26939.0,
+     "trades": 214
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 24088.73,
+     "trades": 359
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 20138.25,
+     "trades": 185
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 19428.05,
+     "trades": 211
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 18372.58,
+     "trades": 134
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 14305.48,
+     "trades": 193
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 12882.5,
+     "trades": 100
+    }
+   ]
+  },
+  {
+   "token_address": "kDYpDGpGxHEFDvGvgPAr786kjYg1qwb3wXQgMYzyzdxJ",
+   "pool_address": "YCqZJSFqd94atUXb3ZPSxkrCW8maWMm11kERe7MQgxHC",
+   "symbol": "HODL2",
+   "name": "Hodl2 Coin",
+   "launchpad": "Moonshot",
+   "launch_date": "2026-11-27",
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 78172.0,
+     "trades": 1127
+    },
+    {
+     "day": 1,
+     "liquidity_usd": 61087.32,
+     "trades": 437
+    },
+    {
+     "day": 2,
+     "liquidity_usd": 58122.07,
+     "trades": 681
+    },
+    {
+     "day": 3,
+     "liquidity_usd": 59817.45,
+     "trades": 984
+    },
+    {
+     "day": 4,
+     "liquidity_usd": 59505.05,
+     "trades": 882
+    },
+    {
+     "day": 5,
+     "liquidity_usd": 56563.22,
+     "trades": 855
+    },
+    {
+     "day": 6,
+     "liquidity_usd": 57833.61,
+     "trades": 655
+    },
+    {
+     "day": 7,
+     "liquidity_usd": 58534.21,
+     "trades": 431
+    }
+   ]
+  }
+ ]
+}

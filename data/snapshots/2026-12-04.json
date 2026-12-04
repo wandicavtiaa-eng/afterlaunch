@@ -1,0 +1,1871 @@
+{
+ "generated_at": "2026-12-04T12:19:57+00:00",
+ "snapshot_date": "2026-12-04",
+ "network": "solana",
+ "mode": "live",
+ "definition": {
+  "alive": "pool liquidity >= $1,000 AND at least 1 trade in the day",
+  "liquidity_threshold_usd": 1000.0,
+  "half_life": "first day the cohort's median liquidity falls to <= 50% of its launch-day median"
+ },
+ "launchpads": [
+  {
+   "launchpad": "Pump.fun",
+   "cohort_size": 79,
+   "alive_now": 58,
+   "survival_day7_pct": null,
+   "survival_day30_pct": null,
+   "liquidity_half_life_days": null,
+   "curve": [
+    {
+     "day": 0,
+     "survival_pct": 73.4,
+     "median_liquidity_usd": 1487.41,
+     "n": 79
+    },
+    {
+     "day": 1,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 2,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 3,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 4,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 5,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 6,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 7,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 8,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 9,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 10,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 11,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 12,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 13,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 14,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 15,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 16,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 17,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 18,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 19,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 20,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 21,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 22,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 23,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 24,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 25,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 26,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 27,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 28,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 29,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    },
+    {
+     "day": 30,
+     "survival_pct": null,
+     "median_liquidity_usd": null,
+     "n": 0
+    }
+   ]
+  }
+ ],
+ "tokens": [
+  {
+   "token_address": "jyKARsMGAfsTR5wTpCXSsYHxmMuYVDhWSYa1zQCpump",
+   "pool_address": "131WqR8Hd2h4qLHtDdq1L4LSsiNz9bq4db2NPVZdy9k6",
+   "symbol": "ANTHLAD",
+   "name": "Anthropic Ladder",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 86275.7581,
+   "trades_24h": 124,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 86275.7581,
+     "trades": 124
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/jyKARsMGAfsTR5wTpCXSsYHxmMuYVDhWSYa1zQCpump"
+  },
+  {
+   "token_address": "AEwLZL85ti4Hg2Yhpd5fKHAwcxZneXJx4RPFBbH1pump",
+   "pool_address": "4DPtyvLrTM3oqngWBsujA3XpEsnAPLdzZvDFMUmiUA65",
+   "symbol": "Anthropic",
+   "name": "Anthropic / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 5583.104,
+   "trades_24h": 23,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 5583.104,
+     "trades": 23
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/AEwLZL85ti4Hg2Yhpd5fKHAwcxZneXJx4RPFBbH1pump"
+  },
+  {
+   "token_address": "9UZ61v73e9jLBtjzk8nD9TqbT8HCrbWHuF2cvzX88QuM",
+   "pool_address": "F53yMB6MZPWKpwZH1QAv7M2hfRcKHy4VumoZ1VQaXdEx",
+   "symbol": "Porygon-Z",
+   "name": "Porygon-Z / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 4502.0187,
+   "trades_24h": 168,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 4502.0187,
+     "trades": 168
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/9UZ61v73e9jLBtjzk8nD9TqbT8HCrbWHuF2cvzX88QuM"
+  },
+  {
+   "token_address": "529w4hK82hDWD7aoa6T23xykqDL1AZ4wQvWppUFcpump",
+   "pool_address": "BVgpLqN9aq8TAS132BfSJ4EN6pAUukYHGPhXMawG2ApR",
+   "symbol": "LaMisery",
+   "name": "LaMisery / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 4405.8529,
+   "trades_24h": 14,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 4405.8529,
+     "trades": 14
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/529w4hK82hDWD7aoa6T23xykqDL1AZ4wQvWppUFcpump"
+  },
+  {
+   "token_address": "F2Ze6R4GrhJiLJGU8n6XosyCB6wx163XNUk9w7Nnpump",
+   "pool_address": "GDTQu3y3aF1WpbyERQn3dvzgnxdL6Y9nb51h7fh7RNcp",
+   "symbol": "HALH",
+   "name": "HALH / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 4322.1116,
+   "trades_24h": 12,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 4322.1116,
+     "trades": 12
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/F2Ze6R4GrhJiLJGU8n6XosyCB6wx163XNUk9w7Nnpump"
+  },
+  {
+   "token_address": "4geD82GG9EikUsnaSMjHLbReGXi3kCmgEAzh8tBnpump",
+   "pool_address": "4i5PPAMrNDBzLgxn27n3C3sK7eLDPenze9YngntaeaNr",
+   "symbol": "Jack",
+   "name": "Jack / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 4252.8036,
+   "trades_24h": 38,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 4252.8036,
+     "trades": 38
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4geD82GG9EikUsnaSMjHLbReGXi3kCmgEAzh8tBnpump"
+  },
+  {
+   "token_address": "HwN9d18tRJukdEN9eP6Fw9XCMkhACiJZ3o5egVR1pump",
+   "pool_address": "H7C9vhQ2ejCuMmnAMib7paFE1fK4UXB7ZUiz7ggKQY9f",
+   "symbol": "Dog Think",
+   "name": "Dog Think / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 3701.02925041266,
+   "trades_24h": 11,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 3701.02925041266,
+     "trades": 11
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HwN9d18tRJukdEN9eP6Fw9XCMkhACiJZ3o5egVR1pump"
+  },
+  {
+   "token_address": "EwMMRcycW5aBwBSwWhGq85cd4U12NsrMczVZW8hYpump",
+   "pool_address": "9dzkjuirRJYhxv3xjGjEtU1ZZ5uVA5HGghWyTqgcW6gJ",
+   "symbol": "MRV",
+   "name": "MRV / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 3477.1768,
+   "trades_24h": 44,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 3477.1768,
+     "trades": 44
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/EwMMRcycW5aBwBSwWhGq85cd4U12NsrMczVZW8hYpump"
+  },
+  {
+   "token_address": "84Rvp8nGm6d78CZUqv5cCU9P2eNU4DpcDvEvWN9fpump",
+   "pool_address": "5DsCGcMz1XRKGTPkzU9rW5tMsEA2p5vn1C4tXEVS3muG",
+   "symbol": "fsip",
+   "name": "fsip / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 3361.8034,
+   "trades_24h": 14,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 3361.8034,
+     "trades": 14
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/84Rvp8nGm6d78CZUqv5cCU9P2eNU4DpcDvEvWN9fpump"
+  },
+  {
+   "token_address": "4uc73vWz6LfngPWVamUCmHvWyiH19Mvso4V9dQusM8u4",
+   "pool_address": "8tbC9PDu8TVkoBh7ZCaAi99La3UNN2ZhDSE9YJ8QZoWx",
+   "symbol": "PQC",
+   "name": "PQC / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2630.5195,
+   "trades_24h": 35,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2630.5195,
+     "trades": 35
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4uc73vWz6LfngPWVamUCmHvWyiH19Mvso4V9dQusM8u4"
+  },
+  {
+   "token_address": "7b6Um5pn7cW9ehoqDeHDWAHDP6Yg2u84dTJoVQsqpump",
+   "pool_address": "9hpyj1oazy3jaH63eGvGotDUchxRs8QcTHt8kd4dou5R",
+   "symbol": "QUANTUM",
+   "name": "QUANTUM / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2630.0548,
+   "trades_24h": 94,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2630.0548,
+     "trades": 94
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/7b6Um5pn7cW9ehoqDeHDWAHDP6Yg2u84dTJoVQsqpump"
+  },
+  {
+   "token_address": "8efFwjk8XJc2JrJvm6avjDoXN7PnV1ZHWgnZaTZbpump",
+   "pool_address": "Hw7oFVNHVooReB6Zkr5fh9ckTiKVsoGEth7vsXDD7EVX",
+   "symbol": "YUMEKO",
+   "name": "YUMEKO / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2596.7436,
+   "trades_24h": 206,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2596.7436,
+     "trades": 206
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/8efFwjk8XJc2JrJvm6avjDoXN7PnV1ZHWgnZaTZbpump"
+  },
+  {
+   "token_address": "BPGviMHoRRw4znMVuzmGUouUvLRsehm2gEUZqzKLpump",
+   "pool_address": "4opKtpXpa4SS3i79pniZSpW6KDMHe27Lq8L91HHLFG2t",
+   "symbol": "Sasi",
+   "name": "Sasi / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2582.1759,
+   "trades_24h": 24,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2582.1759,
+     "trades": 24
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/BPGviMHoRRw4znMVuzmGUouUvLRsehm2gEUZqzKLpump"
+  },
+  {
+   "token_address": "9ESyLWy6yQHzxXctfbaYRKb2mYHhbKRVD518krPfjXvg",
+   "pool_address": "EBF3J3tVjPt6JKnBZDKqBWDRLKXuryo9anhnwRb8giwW",
+   "symbol": "YUMEKO",
+   "name": "YUMEKO / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2525.5409,
+   "trades_24h": 49,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2525.5409,
+     "trades": 49
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/9ESyLWy6yQHzxXctfbaYRKb2mYHhbKRVD518krPfjXvg"
+  },
+  {
+   "token_address": "3p622sYzQRGLspLuc9VyWd3iDwNisGirwq2owuNipump",
+   "pool_address": "8rTWg6HciDmaNjnafwkDXLL3NVADYqNWt5L9FmwUAvkq",
+   "symbol": "YOYO",
+   "name": "YOYO / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2509.2319,
+   "trades_24h": 40,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2509.2319,
+     "trades": 40
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/3p622sYzQRGLspLuc9VyWd3iDwNisGirwq2owuNipump"
+  },
+  {
+   "token_address": "Dog1N5iEcVrZo9XQ3osi2Vj5k47rBm8ffNU43jiBpump",
+   "pool_address": "E9eFweb5Ak5FXgxBLyFHpdpG4kxUsKQ4Assy2br7uzsU",
+   "symbol": "\u00e7arli",
+   "name": "\u00e7arli / PUMP",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2435.4139,
+   "trades_24h": 2,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2435.4139,
+     "trades": 2
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/Dog1N5iEcVrZo9XQ3osi2Vj5k47rBm8ffNU43jiBpump"
+  },
+  {
+   "token_address": "HN36CXJ7rCLNpX2U8gZf3mrTHi3VVRMQ2P2xcbGtpump",
+   "pool_address": "HjckZvk1d3EJKMUz3CacekguAhQMDLCP2effovT8WJSK",
+   "symbol": "HALH",
+   "name": "HALH / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2389.8047,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2389.8047,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HN36CXJ7rCLNpX2U8gZf3mrTHi3VVRMQ2P2xcbGtpump"
+  },
+  {
+   "token_address": "HbeE2Zqe3WyCtEDXkt2qTTCWWhz1EFLZrusXYdd2pump",
+   "pool_address": "12iPGBcv6iCtJxxc2mMNALiEh6zHFtz5aVh4XEYeTbf2",
+   "symbol": "CALMME",
+   "name": "CALMME / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2385.9986,
+   "trades_24h": 21,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2385.9986,
+     "trades": 21
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HbeE2Zqe3WyCtEDXkt2qTTCWWhz1EFLZrusXYdd2pump"
+  },
+  {
+   "token_address": "GHFt4NrYBKp7HxdwxcYeCiYNzoi81dw97kDVAS11pump",
+   "pool_address": "GLsbztccjNgMkNPTXGTRw7YgoJJ2SYA6rU84YTsGUADV",
+   "symbol": "TIHR",
+   "name": "TIHR / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2383.8798,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2383.8798,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/GHFt4NrYBKp7HxdwxcYeCiYNzoi81dw97kDVAS11pump"
+  },
+  {
+   "token_address": "ChmFQQRV3CAvGWeQGavxyc9TgpqNuAuVsvJSeWcppump",
+   "pool_address": "5hdZjrQi8ammxsaZXW1rFvnceciNURLdWbujihuaAMFw",
+   "symbol": "QUANTUM",
+   "name": "QUANTUM / CARDS",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2365.2937,
+   "trades_24h": 11,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2365.2937,
+     "trades": 11
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/ChmFQQRV3CAvGWeQGavxyc9TgpqNuAuVsvJSeWcppump"
+  },
+  {
+   "token_address": "6gXRVo1cwX4VNtukD4ve1xgoGUiRK7DPnpyYJjbNpump",
+   "pool_address": "3yY5cq8ZrViDBL4G5WK3PiW8vpV6qCc1SSQmDsU46G4k",
+   "symbol": "RICK",
+   "name": "RICK / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2181.7627,
+   "trades_24h": 25,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2181.7627,
+     "trades": 25
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/6gXRVo1cwX4VNtukD4ve1xgoGUiRK7DPnpyYJjbNpump"
+  },
+  {
+   "token_address": "FteQqCDyMsVk952bGog2EyXCA9v74VUty8bQZ6MMpump",
+   "pool_address": "F65Nb26hMZ3gT8fLVhAw8EDkt5T3TJqD29piEGcDedNy",
+   "symbol": "INUX",
+   "name": "INUX / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2165.7289,
+   "trades_24h": 118,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2165.7289,
+     "trades": 118
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/FteQqCDyMsVk952bGog2EyXCA9v74VUty8bQZ6MMpump"
+  },
+  {
+   "token_address": "JCK71sVrY1VbMxrLXzmxGZP6DUVUmwv4gkmXSJZVpump",
+   "pool_address": "5NE4Ec4fNyh68Br8AUxtdkQcbp3mEZBZ5utcnxyMfMM9",
+   "symbol": "SCRVAN",
+   "name": "SCRVAN / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 2005.10084839714,
+   "trades_24h": 3,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 2005.10084839714,
+     "trades": 3
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/JCK71sVrY1VbMxrLXzmxGZP6DUVUmwv4gkmXSJZVpump"
+  },
+  {
+   "token_address": "Hz6Xy7ya8cW4BcUujRhY9nL9RFLDH7BGsB8RAjoypump",
+   "pool_address": "GXs3VKr1ADPi2a84rgJqnKXLx7p2mW9i6M5n5mF4sQCW",
+   "symbol": "STENKS",
+   "name": "STENKS / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1975.8519,
+   "trades_24h": 9,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1975.8519,
+     "trades": 9
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/Hz6Xy7ya8cW4BcUujRhY9nL9RFLDH7BGsB8RAjoypump"
+  },
+  {
+   "token_address": "4jW3B3j5VTbdPyv3Dfmgpaf53yCH5toF4ZJ2vKCLpump",
+   "pool_address": "9hd8v8Y45ULxgTqBE6eeHdzaBkLBDhCoJ5GKfYzyEYfs",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1951.7647,
+   "trades_24h": 39,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1951.7647,
+     "trades": 39
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4jW3B3j5VTbdPyv3Dfmgpaf53yCH5toF4ZJ2vKCLpump"
+  },
+  {
+   "token_address": "AruzBHdnWZ7AQfFMyGmzdzZCgZkJxMAPEwWT3YNLpump",
+   "pool_address": "3ae5BCgNiGeXewBwwxBkEt95XfX64VRibYwynqYmJif8",
+   "symbol": "PSI",
+   "name": "PSI / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1792.7283,
+   "trades_24h": 40,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1792.7283,
+     "trades": 40
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/AruzBHdnWZ7AQfFMyGmzdzZCgZkJxMAPEwWT3YNLpump"
+  },
+  {
+   "token_address": "HRcLLWiMpat7jPxfiN3DHQNwb1eMAiRFDdot9A6Lpump",
+   "pool_address": "8G9juU6sg7CnqhUMBDuaStkTkuhL7DcSTpxPHfMr5CdR",
+   "symbol": "TWELWE",
+   "name": "TWELWE / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1708.3447,
+   "trades_24h": 3,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1708.3447,
+     "trades": 3
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HRcLLWiMpat7jPxfiN3DHQNwb1eMAiRFDdot9A6Lpump"
+  },
+  {
+   "token_address": "824Cf8SCFg4wPEooKwru1q8a3rgXpPWzPqR33KGapump",
+   "pool_address": "G79mgZDnHFac2fG3wa1VRCyW97d4YjyHWRr7Ekgy6Ykr",
+   "symbol": "HAMOOD",
+   "name": "HAMOOD / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1692.3929,
+   "trades_24h": 228,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1692.3929,
+     "trades": 228
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/824Cf8SCFg4wPEooKwru1q8a3rgXpPWzPqR33KGapump"
+  },
+  {
+   "token_address": "BS5DNBeLxEgJby1tCBX1jmm4pe12wHGhUEkGDvTpump",
+   "pool_address": "EbVEZyk1yq4FW6knF38VznngfBmCLKExASFdfpiyfq8C",
+   "symbol": "Rich",
+   "name": "Rich / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1660.51079153754,
+   "trades_24h": 7,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1660.51079153754,
+     "trades": 7
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/BS5DNBeLxEgJby1tCBX1jmm4pe12wHGhUEkGDvTpump"
+  },
+  {
+   "token_address": "CPmtv57UYz7gPyJtEb9uPWZufb61bmiCCerEXQtXAz1W",
+   "pool_address": "6wHjgjVyWQxN5EXbTumbsTcq4DRemjQELfrN9BzonuGo",
+   "symbol": "GATORPUP",
+   "name": "GATORPUP / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1629.9652,
+   "trades_24h": 16,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1629.9652,
+     "trades": 16
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/CPmtv57UYz7gPyJtEb9uPWZufb61bmiCCerEXQtXAz1W"
+  },
+  {
+   "token_address": "6MwZYhsB5VrcnWEK54DdcoTPVik5aC2fAZyR2P5bpump",
+   "pool_address": "Ej6QbpQR6UWHGixRHtoFvp6P48GJoKwBRahQ27ZKL2my",
+   "symbol": "SLOP",
+   "name": "SLOP / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1580.5052,
+   "trades_24h": 9,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1580.5052,
+     "trades": 9
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/6MwZYhsB5VrcnWEK54DdcoTPVik5aC2fAZyR2P5bpump"
+  },
+  {
+   "token_address": "GGySuEFTtfTdujcs993vnaJQSr6KTanY28uJN1QDpump",
+   "pool_address": "AYJhQcF9RzpzttWcrK9Cet4gnbHUgN3se1QB2msCMahd",
+   "symbol": "SAVIOR",
+   "name": "SAVIOR / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1569.9476,
+   "trades_24h": 5,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1569.9476,
+     "trades": 5
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/GGySuEFTtfTdujcs993vnaJQSr6KTanY28uJN1QDpump"
+  },
+  {
+   "token_address": "DwvGLxge1C6kuKEJxu7nQtS8FQ8g81A8SUWjQUgJpump",
+   "pool_address": "B44gsaDrMXThgADVmT8sb6cHFxVuFFLpNRRd3hMJ4cMR",
+   "symbol": "DOGE PAID",
+   "name": "DOGE PAID / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1549.911,
+   "trades_24h": 11,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1549.911,
+     "trades": 11
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/DwvGLxge1C6kuKEJxu7nQtS8FQ8g81A8SUWjQUgJpump"
+  },
+  {
+   "token_address": "DFTxVkA3Dg5XbFsmqWbM98yfLgyVL2AorLFDqekDpump",
+   "pool_address": "2aE1imMkhTNrSiV9hdf12UuiGyE3pLndgDFvMtK6uAUv",
+   "symbol": "fomo",
+   "name": "fomo / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1536.8163,
+   "trades_24h": 17,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1536.8163,
+     "trades": 17
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/DFTxVkA3Dg5XbFsmqWbM98yfLgyVL2AorLFDqekDpump"
+  },
+  {
+   "token_address": "8hcJp6cfnfdcQXBg9wCCL6Y7z7HGd8dNrpapaZbupump",
+   "pool_address": "DWMGPfqv88GdZaSqKJCSmNeNuC4SnjekH54iqVBXoASi",
+   "symbol": "BEARISH",
+   "name": "BEARISH / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1531.5247,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1531.5247,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/8hcJp6cfnfdcQXBg9wCCL6Y7z7HGd8dNrpapaZbupump"
+  },
+  {
+   "token_address": "FZQe9aJFEXuhgUxiEReit2LzcnuMywgaFEkjnWiWpump",
+   "pool_address": "7dqZshXDCyhP3NwqA5K5pgSq4edv2WogcCrDHi8yhtQi",
+   "symbol": "GROK",
+   "name": "GROK / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1530.6374,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1530.6374,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/FZQe9aJFEXuhgUxiEReit2LzcnuMywgaFEkjnWiWpump"
+  },
+  {
+   "token_address": "7iyRR2NwF3Fuqc7Mz186PWu8xG3PKukt5WBLz18Vpump",
+   "pool_address": "GaYgQrWnnuv8pgLC83TXX5rWVg5VfFkN2usodrjBR1WE",
+   "symbol": "MOGS",
+   "name": "MOGS / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1499.3001,
+   "trades_24h": 2,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1499.3001,
+     "trades": 2
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/7iyRR2NwF3Fuqc7Mz186PWu8xG3PKukt5WBLz18Vpump"
+  },
+  {
+   "token_address": "iuWoX5LECjGWfYVD1ynAC3SP6cZvkMuysT6kHFwpump",
+   "pool_address": "3t9aEt1TSD13FQZGMbkAp8UX1FGn4yz7zV71uya7B5uo",
+   "symbol": "Jesus",
+   "name": "Jesus / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1490.1782,
+   "trades_24h": 11,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1490.1782,
+     "trades": 11
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/iuWoX5LECjGWfYVD1ynAC3SP6cZvkMuysT6kHFwpump"
+  },
+  {
+   "token_address": "wPqybZoj1f4DbUGAnFssenpvo37FaNHEUmcCGhLpump",
+   "pool_address": "CwMdJPdkv2xnCS7qZ3pocDcSdTw8ykREXZrcsjXsrNsc",
+   "symbol": "Jesus",
+   "name": "Jesus / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1487.5323,
+   "trades_24h": 16,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1487.5323,
+     "trades": 16
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/wPqybZoj1f4DbUGAnFssenpvo37FaNHEUmcCGhLpump"
+  },
+  {
+   "token_address": "6Y2au11nrkQTx5m2G2AXK8bJrisC3kKiMCGBGYgHpump",
+   "pool_address": "AYVy1SkcQ7V6VeibbCHgf9e88qG4X2RmCnbs9Bs3LLFr",
+   "symbol": "dogbaton",
+   "name": "dogbaton / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1487.4101,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1487.4101,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/6Y2au11nrkQTx5m2G2AXK8bJrisC3kKiMCGBGYgHpump"
+  },
+  {
+   "token_address": "4iuqMyW7vnK3qXhUZwgPjGJbGKLSZ6LiaHkK5wPhpump",
+   "pool_address": "HdKpWMwpyBoFuqQNfSsoebt7zktosLxSRznKKrGnxQ9F",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1484.4299,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1484.4299,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4iuqMyW7vnK3qXhUZwgPjGJbGKLSZ6LiaHkK5wPhpump"
+  },
+  {
+   "token_address": "5y7V7KfNRjfFbFM3JM84MMhN7F1wMQGvSkfp2X6Vpump",
+   "pool_address": "E3aRU3HPf2CBFaaAHZ6SZ3ejAaDV64FCad5ZxRz9bB88",
+   "symbol": "BTC-SAT",
+   "name": "BTC-SAT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1483.84046365412,
+   "trades_24h": 2,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1483.84046365412,
+     "trades": 2
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/5y7V7KfNRjfFbFM3JM84MMhN7F1wMQGvSkfp2X6Vpump"
+  },
+  {
+   "token_address": "GHq6RHUyF2CWHkq6bKyRBA4jx71SfjdjdQ2K4QS5pump",
+   "pool_address": "C855tq1WLtz1wmPaCKatiQ65jsiuULipJv5iwLcPVmYr",
+   "symbol": "Farming",
+   "name": "Farming / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1483.00917544778,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1483.00917544778,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/GHq6RHUyF2CWHkq6bKyRBA4jx71SfjdjdQ2K4QS5pump"
+  },
+  {
+   "token_address": "2JPudNeyD5ks5QpHT2WTxyM4arcYocBTy9DTUTKepump",
+   "pool_address": "GR8nGoQvnZjxzTwRAAbysnYiCofL8nXFkggwrE1nnzYW",
+   "symbol": "FORGE",
+   "name": "FORGE / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1481.2143,
+   "trades_24h": 25,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1481.2143,
+     "trades": 25
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/2JPudNeyD5ks5QpHT2WTxyM4arcYocBTy9DTUTKepump"
+  },
+  {
+   "token_address": "9zbkVpFuht3SjMTXS6VkCXcpmr56Et5brRH8ozsRpump",
+   "pool_address": "66cxzwp4ankAaow6gMQvTDcEVmKue8e72PFvHUw2ygCf",
+   "symbol": "$CCOW",
+   "name": "$CCOW / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1479.07736437465,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1479.07736437465,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/9zbkVpFuht3SjMTXS6VkCXcpmr56Et5brRH8ozsRpump"
+  },
+  {
+   "token_address": "HrdaH7kuMNYtJdxsVMFVhqNdnMWsaKsZQhWkDBawpump",
+   "pool_address": "73vvPfJoJnj4K5Ny74vYErtnEtooZ2hTTuryAzT1CasS",
+   "symbol": "$PURRAI",
+   "name": "$PURRAI / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1478.97652480576,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1478.97652480576,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HrdaH7kuMNYtJdxsVMFVhqNdnMWsaKsZQhWkDBawpump"
+  },
+  {
+   "token_address": "9K4QxmRgv1aMqDM7mW4VD1ACX95FcCjBdBhpUwkApump",
+   "pool_address": "9re3UxWF1eeEu2K8JXJGdh6pcHY6fY82428qgGu3LYvj",
+   "symbol": "WIFERICH",
+   "name": "WIFERICH / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1478.28607240638,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1478.28607240638,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/9K4QxmRgv1aMqDM7mW4VD1ACX95FcCjBdBhpUwkApump"
+  },
+  {
+   "token_address": "8Qcrh83W41pt7RvHyCEt7nA9a8fuPsCUNdVPCa72pump",
+   "pool_address": "3tb8zFvtFoKJwZr8GgEp7LJizbs4hiQ6DmkDAXT86nSp",
+   "symbol": "SHORTCAT",
+   "name": "SHORTCAT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1476.45932007791,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1476.45932007791,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/8Qcrh83W41pt7RvHyCEt7nA9a8fuPsCUNdVPCa72pump"
+  },
+  {
+   "token_address": "BBwGTopiCzQ6mTYBf2T5oSH1eyoNWSP7CywXkPwgpump",
+   "pool_address": "5Ki9riFtPmFqbwy8G7TzWLekG6igE9HDx94hQemgGD9k",
+   "symbol": "MOGS",
+   "name": "MOGS / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1476.0631,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1476.0631,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/BBwGTopiCzQ6mTYBf2T5oSH1eyoNWSP7CywXkPwgpump"
+  },
+  {
+   "token_address": "G7ekCUjtwtKepQN3BGLoAtESqg5Ji4F5Gt7V8dx6pump",
+   "pool_address": "2kyPvTVPyRhbzJGPraSi958N1ZUZV92K21Uth1jvCTHo",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1308.3807,
+   "trades_24h": 217,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1308.3807,
+     "trades": 217
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/G7ekCUjtwtKepQN3BGLoAtESqg5Ji4F5Gt7V8dx6pump"
+  },
+  {
+   "token_address": "3oeqLhg91uwP9nrW6DwkqPoSCMgKUcuTivt3syKjpump",
+   "pool_address": "BZYcRPS9sw8VzkFrg6H2Kgt9RgEwQp32V3G2zuSum8um",
+   "symbol": "PRAY",
+   "name": "PRAY / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1304.0523,
+   "trades_24h": 1,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1304.0523,
+     "trades": 1
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/3oeqLhg91uwP9nrW6DwkqPoSCMgKUcuTivt3syKjpump"
+  },
+  {
+   "token_address": "DTmSKsyToLKy6ZqZMKyDfeFvqDxuum6SAFu1Sw4Qpump",
+   "pool_address": "AapNd5kAKaZAyT5jqhvbZ2175ouSMos2ZcXJ8PCBWiWw",
+   "symbol": "Rich",
+   "name": "Rich / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1256.2572,
+   "trades_24h": 32,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1256.2572,
+     "trades": 32
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/DTmSKsyToLKy6ZqZMKyDfeFvqDxuum6SAFu1Sw4Qpump"
+  },
+  {
+   "token_address": "Bi16J7GiR7EfzhDrp6VcV175Mp1gBmrtAZRtaJgYpump",
+   "pool_address": "DHV5NVSUTCA6k55CxfMecyUrf7CzcGbWoiLf21QYTiVg",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1207.8541,
+   "trades_24h": 164,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1207.8541,
+     "trades": 164
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/Bi16J7GiR7EfzhDrp6VcV175Mp1gBmrtAZRtaJgYpump"
+  },
+  {
+   "token_address": "rHQwdpVk7HwdCj9cEMU1ZrfWrGsDdVhf8E8hD69pump",
+   "pool_address": "7SeAeyAgjmDxLuCynBZgf2fNUSBJSWbZvay4z5FihR3Y",
+   "symbol": "SOLQUEEN",
+   "name": "SOLQUEEN / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1175.5451,
+   "trades_24h": 34,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1175.5451,
+     "trades": 34
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/rHQwdpVk7HwdCj9cEMU1ZrfWrGsDdVhf8E8hD69pump"
+  },
+  {
+   "token_address": "6Bj1npJL7hirtVr6d9Tqo1JuS9TjtnKf7aSstftSpump",
+   "pool_address": "CVUD8VaYxq1w3asH3DhAtk8N9n8cqg4RHxZckGAH7k6o",
+   "symbol": "MGOAT",
+   "name": "MGOAT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1147.32222439633,
+   "trades_24h": 5,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1147.32222439633,
+     "trades": 5
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/6Bj1npJL7hirtVr6d9Tqo1JuS9TjtnKf7aSstftSpump"
+  },
+  {
+   "token_address": "5QKu1o3Bvfknd32pHia3fwm2dio5xZDwXaMNn1dEpump",
+   "pool_address": "475Em87zPVA2fz1ZvCVSGwv1eBdi8qzQvg7kS4QAiFrV",
+   "symbol": "Sasi",
+   "name": "Sasi / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1145.3201,
+   "trades_24h": 5,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1145.3201,
+     "trades": 5
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/5QKu1o3Bvfknd32pHia3fwm2dio5xZDwXaMNn1dEpump"
+  },
+  {
+   "token_address": "DcwuUFMsLmxLu5op3NeHjeMXcrsxNEhG5nKkfTWnpump",
+   "pool_address": "EAtGTKurkwwtmMKA4cUyxoJav23J7L32HNAkgiPwhjzs",
+   "symbol": "WEIRDCAT",
+   "name": "WEIRDCAT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1035.5421,
+   "trades_24h": 32,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1035.5421,
+     "trades": 32
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/DcwuUFMsLmxLu5op3NeHjeMXcrsxNEhG5nKkfTWnpump"
+  },
+  {
+   "token_address": "3oZzsdq4grCeKJABHrMwn5ZiRzUZ1DDofcEjW6WCpump",
+   "pool_address": "6YCkRWU9oMbQ2UaqV5HHENahGni7vB3Vzh67q9SEDJdG",
+   "symbol": "SCRVAN",
+   "name": "SCRVAN / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": true,
+   "death_day": null,
+   "liquidity_now_usd": 1014.30839038649,
+   "trades_24h": 4,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 1014.30839038649,
+     "trades": 4
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/3oZzsdq4grCeKJABHrMwn5ZiRzUZ1DDofcEjW6WCpump"
+  },
+  {
+   "token_address": "EiLKfjhb2RysXFN96E9JuzLB7U3Er78Smx8BovA1pump",
+   "pool_address": "AsQ7qGnyn2XkmMVavpU9yCyJaQYrKn8yTm7ATqfLkzSK",
+   "symbol": "CHINA",
+   "name": "CHINA / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 853.6382,
+   "trades_24h": 50,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 853.6382,
+     "trades": 50
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/EiLKfjhb2RysXFN96E9JuzLB7U3Er78Smx8BovA1pump"
+  },
+  {
+   "token_address": "AVmqAcrxn5kNq3E9pJyzxihdF761FNi2HSRfn6fFpump",
+   "pool_address": "8WW2RtuGkstkdTdk7BX4QM22AXjxakAD7BygGx2TPqmu",
+   "symbol": "fsip",
+   "name": "fsip / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 752.5255,
+   "trades_24h": 43,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 752.5255,
+     "trades": 43
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/AVmqAcrxn5kNq3E9pJyzxihdF761FNi2HSRfn6fFpump"
+  },
+  {
+   "token_address": "HASdDGFK9K39jMFFiCAmhpAy2FFabyR88UmBGZwSpump",
+   "pool_address": "EFXZ4MkmY9KpE237B7JpqbuUsQXYpqW7D7zKNsGJ8Hn7",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 625.399512149755,
+   "trades_24h": 5,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 625.399512149755,
+     "trades": 5
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HASdDGFK9K39jMFFiCAmhpAy2FFabyR88UmBGZwSpump"
+  },
+  {
+   "token_address": "4o6KvypQavg6swpwNtMcGucrP4ChYuwh5EVSUyoMpump",
+   "pool_address": "CDXVxyLeX3SuAmtVQVoigxSD7ceFvHHpbqVtB9nXGqFL",
+   "symbol": "DERP",
+   "name": "DERP / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 520.5237,
+   "trades_24h": 22,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 520.5237,
+     "trades": 22
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4o6KvypQavg6swpwNtMcGucrP4ChYuwh5EVSUyoMpump"
+  },
+  {
+   "token_address": "GfW3UdEeg3RZSPsEpRgDHmpXvsVDdTNyFYzy8LRDpump",
+   "pool_address": "84uD6Gkrucg6vpjGaXugBfyUcHCCxpq3tynpJppZBw4D",
+   "symbol": "FROGGY",
+   "name": "FROGGY / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 456.3463,
+   "trades_24h": 15,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 456.3463,
+     "trades": 15
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/GfW3UdEeg3RZSPsEpRgDHmpXvsVDdTNyFYzy8LRDpump"
+  },
+  {
+   "token_address": "4UDQUipLFs6GNH2ULBeGmCqN1ZesJhVwZpR7FRQBpump",
+   "pool_address": "7AmCNQ9hWMrLZDTz5KyQ7nzNXjSF6x7zan4doiQB49Tr",
+   "symbol": "\u20acWND",
+   "name": "\u20acWND / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 292.0522,
+   "trades_24h": 50,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 292.0522,
+     "trades": 50
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4UDQUipLFs6GNH2ULBeGmCqN1ZesJhVwZpR7FRQBpump"
+  },
+  {
+   "token_address": "3WYngTgej9ZCmZqH42AHfp1az7Z6KfxeszQRKeY2pump",
+   "pool_address": "BSiCP5ypq2NHmM8mSmStQMSW5cza7NMtSNmGDT9HuPmh",
+   "symbol": "\u20acWND",
+   "name": "\u20acWND / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 290.2147,
+   "trades_24h": 54,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 290.2147,
+     "trades": 54
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/3WYngTgej9ZCmZqH42AHfp1az7Z6KfxeszQRKeY2pump"
+  },
+  {
+   "token_address": "HKkbs2P79B2gFteekso1G1Bvs6SGKuHfVRUztoHepump",
+   "pool_address": "H2aHJnUpHq9qZBowrE3iWsGPwFCW9sBXxieakj2iTSXY",
+   "symbol": "Diamond",
+   "name": "Diamond / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 250.8512,
+   "trades_24h": 71,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 250.8512,
+     "trades": 71
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/HKkbs2P79B2gFteekso1G1Bvs6SGKuHfVRUztoHepump"
+  },
+  {
+   "token_address": "CjcyqFsZCkhYPLmhAburo4CEWre4q8gBTxyjekwypump",
+   "pool_address": "CBScdKB7iqTnSv7KEEo46oYNKjLhkE477LTAjUAwaiX5",
+   "symbol": "Sasi",
+   "name": "Sasi / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 245.6065,
+   "trades_24h": 85,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 245.6065,
+     "trades": 85
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/CjcyqFsZCkhYPLmhAburo4CEWre4q8gBTxyjekwypump"
+  },
+  {
+   "token_address": "6FPF9NpxXurASiXihDymnJR1WjZbEJSDjtrg75Ztpump",
+   "pool_address": "5pSoVK7UMGVeHHzN1sG6rxWn5vFbnsEsL24Zc1LHiXB6",
+   "symbol": "GrenCAT",
+   "name": "GrenCAT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 231.554,
+   "trades_24h": 74,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 231.554,
+     "trades": 74
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/6FPF9NpxXurASiXihDymnJR1WjZbEJSDjtrg75Ztpump"
+  },
+  {
+   "token_address": "AWHRvWe4DsCZqZbn3NnPGJC3LXJojyBhaQvJCvFLpump",
+   "pool_address": "CdWqP3cc1xbStcNWsynNCaWLufmsrS5rHwjmucXsRbMH",
+   "symbol": "PRAY",
+   "name": "PRAY / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 149.8024,
+   "trades_24h": 37,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 149.8024,
+     "trades": 37
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/AWHRvWe4DsCZqZbn3NnPGJC3LXJojyBhaQvJCvFLpump"
+  },
+  {
+   "token_address": "J3gUmg8LqkvTSyPi3TpMk96ybjjNkvhGCm1YSXgXpump",
+   "pool_address": "A1R8LWGSvKqhRkSgBB2ttYfLamjczt9RwWp43aF2Wwm3",
+   "symbol": "HALH",
+   "name": "HALH / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 126.061,
+   "trades_24h": 43,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 126.061,
+     "trades": 43
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/J3gUmg8LqkvTSyPi3TpMk96ybjjNkvhGCm1YSXgXpump"
+  },
+  {
+   "token_address": "57BP76x2j517fyWG5eZ9hoLYMtWNznymghUSLupdpump",
+   "pool_address": "4vnsNcnBNsxTfW6VU3BgTx886Vr1MipN1AP24QvUYuzD",
+   "symbol": "SOLQueen",
+   "name": "SOLQueen / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 99.0671,
+   "trades_24h": 153,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 99.0671,
+     "trades": 153
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/57BP76x2j517fyWG5eZ9hoLYMtWNznymghUSLupdpump"
+  },
+  {
+   "token_address": "21MD1nphFrRhm3YyC9rWrCBP6ERUcSWfypnsGkpEpump",
+   "pool_address": "Lq4t2cNEpSG7v66dyqkBi1gojP3pFJjeE63qqPncTLf",
+   "symbol": "KiritoNime",
+   "name": "KiritoNime / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 87.1519,
+   "trades_24h": 121,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 87.1519,
+     "trades": 121
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/21MD1nphFrRhm3YyC9rWrCBP6ERUcSWfypnsGkpEpump"
+  },
+  {
+   "token_address": "Am1AVKsKMuC3xGEdioR4yN2tEBHUSkG7zT2De992pump",
+   "pool_address": "7JkzNhUGzvCGCqs3A8raPCVEifsdVMrRx8dFnwYsgyW6",
+   "symbol": "Krown",
+   "name": "Krown / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 47.1956,
+   "trades_24h": 107,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 47.1956,
+     "trades": 107
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/Am1AVKsKMuC3xGEdioR4yN2tEBHUSkG7zT2De992pump"
+  },
+  {
+   "token_address": "CWNSrM1Jr22XsWAgYUwKDoaGGHCkc3LRQJsVRWP2pump",
+   "pool_address": "hdyty4nfqdKQngT2eqMm8DUi1FkD5ToDm5LV6BpmMKW",
+   "symbol": "$AURA",
+   "name": "$AURA / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 32.062,
+   "trades_24h": 181,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 32.062,
+     "trades": 181
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/CWNSrM1Jr22XsWAgYUwKDoaGGHCkc3LRQJsVRWP2pump"
+  },
+  {
+   "token_address": "4ZEwu8cwzuxuzgKyxV1j1USvaMH7dWrfxP45knCvpump",
+   "pool_address": "FF8zAt1B1FyJVXZcVNApB28bvCgXXff2WVVsGmzVNrJ6",
+   "symbol": "STENKS",
+   "name": "STENKS / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 22.2947,
+   "trades_24h": 112,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 22.2947,
+     "trades": 112
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4ZEwu8cwzuxuzgKyxV1j1USvaMH7dWrfxP45knCvpump"
+  },
+  {
+   "token_address": "9cUSw3odJ1hCzmwgoPtYxGUGibrLh4stUnEt7RKApump",
+   "pool_address": "9GQJqD33bK8j1DDvut7P4PCAUQr5mbxY8pfR9QNSVybx",
+   "symbol": "REGIFT",
+   "name": "REGIFT / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 16.8148,
+   "trades_24h": 197,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 16.8148,
+     "trades": 197
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/9cUSw3odJ1hCzmwgoPtYxGUGibrLh4stUnEt7RKApump"
+  },
+  {
+   "token_address": "4kiW2N5wU1JFPoxHKXEErCPaemwxHhctJXw8cF94pump",
+   "pool_address": "Ezd6W6Tw1RXdbiWfGputAYnQcGTrSEn9XgpyjWUJutQD",
+   "symbol": "DOOROC",
+   "name": "Doomed Rocket",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 8.8405,
+   "trades_24h": 160,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 8.8405,
+     "trades": 160
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/4kiW2N5wU1JFPoxHKXEErCPaemwxHhctJXw8cF94pump"
+  },
+  {
+   "token_address": "F8nDukMHa9tTAvBvc2JHgF8ARsnEQ8itKg97f7yfpump",
+   "pool_address": "84wYUUuyHsn5VsQwmBLAy6uoiDt93bciMV16B6vqYthg",
+   "symbol": "STONE",
+   "name": "STONE / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 6.8204,
+   "trades_24h": 544,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 6.8204,
+     "trades": 544
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/F8nDukMHa9tTAvBvc2JHgF8ARsnEQ8itKg97f7yfpump"
+  },
+  {
+   "token_address": "DkSn64FtFZ6mWuW96TCukgsyyLc9WS9haC96BWBHpump",
+   "pool_address": "H4HPKjZYCoupAZx32hESR9kr2h4WRY16RgCKqb6LkFzT",
+   "symbol": "SAVPIR",
+   "name": "SAVPIR / SOL",
+   "launchpad": "Pump.fun",
+   "launch_date": "2026-12-04",
+   "age_days": 0,
+   "alive_now": false,
+   "death_day": 0,
+   "liquidity_now_usd": 5.4833,
+   "trades_24h": 88,
+   "daily": [
+    {
+     "day": 0,
+     "liquidity_usd": 5.4833,
+     "trades": 88
+    }
+   ],
+   "explorer_url": "https://solscan.io/token/DkSn64FtFZ6mWuW96TCukgsyyLc9WS9haC96BWBHpump"
+  }
+ ],
+ "attribution": "Data by CoinGecko API"
+}

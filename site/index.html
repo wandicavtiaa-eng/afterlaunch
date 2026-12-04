@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfterLaunch — Solana Launchpad Survival Index</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AfterLaunch</h1>
+  <p class="tagline">Solana Launchpad Survival Index — most Solana tokens die in a week. We track exactly how many, how fast, and where.</p>
+  <p id="meta" class="meta"></p>
+  <p id="sample-banner" class="banner" hidden>Sample data — illustrative snapshot. Run <code>collect.py</code> with a CoinGecko API key for live data.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Survival leaderboard</h2>
+    <div id="cards" class="cards"></div>
+    <div class="tablewrap">
+      <table id="pad-table">
+        <thead><tr>
+          <th>Launchpad</th><th>Cohort</th><th>Alive now</th>
+          <th>Survival day 7</th><th>Survival day 30</th><th>Liquidity half-life</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Survival curves (% of cohort still alive, by days since launch)</h2>
+    <div id="chart" class="chart"></div>
+    <div id="legend" class="legend"></div>
+  </section>
+
+  <section>
+    <h2>Tokens</h2>
+    <label>Launchpad
+      <select id="pad-filter">
+        <option value="">All</option>
+      </select>
+    </label>
+    <label>Status
+      <select id="status-filter">
+        <option value="">All</option>
+        <option value="alive">Alive</option>
+        <option value="dead">Dead</option>
+      </select>
+    </label>
+    <div class="tablewrap">
+      <table id="token-table">
+        <thead><tr>
+          <th>Token</th><th>Launchpad</th><th>Launched</th><th>Age</th>
+          <th>Status</th><th>Died on day</th><th>Liquidity now</th><th>Trades 24h</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="drilldown" hidden>
+    <h2 id="dd-title">Token</h2>
+    <div id="dd-info"></div>
+    <div id="dd-chart" class="chart"></div>
+  </section>
+
+  <section>
+    <h2>How “alive” is defined</h2>
+    <p id="definition"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Data by CoinGecko API · Built on Solana on-chain data · AfterLaunch</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
