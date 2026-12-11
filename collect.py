@@ -88,6 +88,21 @@ class CoinGeckoClient:
             {"aggregate": 1},
         )
 
+    def pools_multi(self, pool_addresses: list[str]) -> dict:
+        """Current state of several pools at once (comma-separated, <=30).
+
+        Used to re-observe tracked cohort tokens on later days — without
+        this, only launch-day (day 0) observations would ever exist and
+        day-7/day-30 survival could never be computed.
+        """
+        return self.get(
+            f"/onchain/networks/{NETWORK}/pools/multi/{','.join(pool_addresses)}"
+        )
+
+    def pool(self, pool_address: str) -> dict:
+        """Current state of one pool (fallback if the multi route fails)."""
+        return self.get(f"/onchain/networks/{NETWORK}/pools/{pool_address}")
+
     def token_info(self, token_address: str) -> dict:
         return self.get(f"/onchain/networks/{NETWORK}/tokens/{token_address}/info")
 
@@ -168,6 +183,16 @@ def fetch_live(api_key: str) -> dict:
             )
             key = token_address
             series = history.get(key, {"launch_date": created, "daily": []})
+            # Persist identity so later runs can re-observe this token even
+            # after it falls out of the newest-pools intake.
+            series.update(
+                {
+                    "pool_address": pool_address,
+                    "symbol": symbol,
+                    "name": name,
+                    "launchpad": launchpad,
+                }
+            )
             launch_day = date.fromisoformat(series["launch_date"])
             day_index = (date.today() - launch_day).days
             if not series["daily"] or series["daily"][-1]["day"] != day_index:
@@ -175,17 +200,96 @@ def fetch_live(api_key: str) -> dict:
                     {"day": day_index, "liquidity_usd": reserve, "trades": trades}
                 )
             history[key] = series
-            tokens.append(
-                {
-                    "token_address": token_address,
-                    "pool_address": pool_address,
-                    "symbol": symbol,
-                    "name": name,
-                    "launchpad": launchpad,
-                    "launch_date": series["launch_date"],
-                    "daily": series["daily"],
-                }
+            seen_tokens.add(key)
+
+    # --- Re-observe tracked cohorts -------------------------------------
+    # Intake above only sees the newest pools, so without this step every
+    # token would keep exactly one (day-0) observation forever. Re-fetch
+    # the current pool state for every tracked token aged 1..MAX_DAY that
+    # was not already observed today, oldest cohorts first (their day-7
+    # readings are the most valuable). Failures here are non-fatal: the
+    # snapshot is still written from whatever was observed.
+    def pool_state(attrs: dict) -> tuple[float, int]:
+        reserve = float(attrs.get("reserve_in_usd") or 0)
+        h24 = (attrs.get("transactions", {}) or {}).get("h24", {}) or {}
+        trades = int(h24.get("buys", 0)) + int(h24.get("sells", 0))
+        return reserve, trades
+
+    pending = []
+    for key, series in history.items():
+        if key in seen_tokens or not series.get("pool_address"):
+            continue
+        age = (date.today() - date.fromisoformat(series["launch_date"])).days
+        if 1 <= age <= MAX_DAY and not any(r["day"] == age for r in series["daily"]):
+            pending.append((series["launch_date"], key, age))
+    pending.sort()
+
+    observed = 0
+    for start in range(0, len(pending), 30):
+        batch = pending[start : start + 30]
+        by_pool = {history[key]["pool_address"]: (key, age) for _, key, age in batch}
+        states: dict[str, dict] = {}
+        route_failed = False
+        try:
+            resp = client.pools_multi(list(by_pool))
+            for item in resp.get("data", []) or []:
+                attrs = item.get("attributes", {}) or {}
+                if attrs.get("address") in by_pool:
+                    states[attrs["address"]] = attrs
+        except Exception as exc:  # multi route unavailable -> single-pool fallback
+            route_failed = True
+            print(f"warning: pools/multi failed ({type(exc).__name__}); "
+                  "falling back to single-pool reads", file=sys.stderr)
+            failures = 0
+            for pool_address in by_pool:
+                try:
+                    item = client.pool(pool_address).get("data", {}) or {}
+                    attrs = item.get("attributes", {}) or {}
+                    if attrs:
+                        states[pool_address] = attrs
+                    failures = 0
+                except Exception:
+                    failures += 1
+                    if failures >= 3:
+                        print("warning: single-pool reads failing; "
+                              "keeping partial re-observations", file=sys.stderr)
+                        break
+        if route_failed and not states:
+            # Both routes failed for a whole batch: the endpoint is down or
+            # unreachable. Stop here instead of hammering it batch by batch;
+            # tomorrow's run re-observes at the next age.
+            print("warning: re-observation unavailable this run; "
+                  "snapshot uses intake + prior observations", file=sys.stderr)
+            break
+        for pool_address, attrs in states.items():
+            key, age = by_pool[pool_address]
+            reserve, trades = pool_state(attrs)
+            history[key]["daily"].append(
+                {"day": age, "liquidity_usd": reserve, "trades": trades}
             )
+            history[key]["daily"].sort(key=lambda r: r["day"])
+            observed += 1
+    if pending:
+        print(f"re-observed {observed}/{len(pending)} tracked cohort tokens")
+
+    # Snapshot = every tracked token still inside the 30-day window, not
+    # just today's intake, so survival curves span all cohorts.
+    for key, series in history.items():
+        age = (date.today() - date.fromisoformat(series["launch_date"])).days
+        if age > MAX_DAY or not series.get("launchpad"):
+            continue
+        tokens.append(
+            {
+                "token_address": key,
+                "pool_address": series.get("pool_address", ""),
+                "symbol": series.get("symbol", "?"),
+                "name": series.get("name", "?"),
+                "launchpad": series["launchpad"],
+                "launch_date": series["launch_date"],
+                "daily": series["daily"],
+                "observed_today": any(r["day"] == age for r in series["daily"]),
+            }
+        )
     history_path.parent.mkdir(parents=True, exist_ok=True)
     history_path.write_text(json.dumps(history, indent=1))
     return {"snapshot_date": today, "network": NETWORK, "tokens": tokens}
@@ -214,6 +318,9 @@ def compute_snapshot(raw: dict, threshold: float, mode: str) -> dict:
         if daily and is_alive(daily[-1], threshold):
             death_day = None
         last = daily[-1] if daily else {"liquidity_usd": 0, "trades": 0, "day": 0}
+        # A token not re-observed today has unknown current status; never
+        # present its last (stale) reading as "alive now".
+        observed_today = t.get("observed_today", True)
         entry = {
             "token_address": t["token_address"],
             "pool_address": t.get("pool_address", ""),
@@ -222,8 +329,9 @@ def compute_snapshot(raw: dict, threshold: float, mode: str) -> dict:
             "launchpad": t["launchpad"],
             "launch_date": t["launch_date"],
             "age_days": last["day"],
-            "alive_now": is_alive(last, threshold),
-            "death_day": death_day,
+            "alive_now": bool(observed_today and is_alive(last, threshold)),
+            "observed_today": bool(observed_today),
+            "death_day": death_day if observed_today else None,
             "liquidity_now_usd": last["liquidity_usd"],
             "trades_24h": last["trades"],
             "daily": daily,

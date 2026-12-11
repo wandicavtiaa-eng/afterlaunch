@@ -57,6 +57,7 @@ CoinGecko data is the core of the product, via the **Pro API**
 | Endpoint | Used for |
 |---|---|
 | `GET /onchain/pools/megafilter?networks=solana` (sorted by `pool_created_at_desc`, pages 1–5) | Cohort intake — the newest Solana pools, i.e. tokens at birth; each pool's dex relationship identifies its launchpad |
+| `GET /onchain/networks/solana/pools/multi/{addresses}` (batches of 30; single-pool `GET …/pools/{address}` as fallback) | Daily re-observation — every tracked token aged 1–30 days is re-fetched so survival curves get real day-7/day-30 readings, not just launch-day ones |
 | `GET /onchain/networks/solana/tokens/{address}/info` | Token metadata; its GeckoTerminal category ids identify the launchpad for tokens born on shared bonding-curve infrastructure (e.g. Meteora DBC) |
 
 From those responses the collector derives, per token and day: pool
