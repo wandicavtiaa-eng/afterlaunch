@@ -2,6 +2,8 @@
 
 *Most Solana tokens die in a week. We track exactly how many, how fast, and where.*
 
+**Live demo:** https://wandicavtiaa-eng.github.io/afterlaunch/ — updated daily from the CoinGecko API.
+
 Every day, thousands of tokens are born on Solana launchpads (Pump.fun,
 LetsBonk, Moonshot, …). Price dashboards only show the tokens that are hot
 *right now* — pure survivorship bias. **AfterLaunch follows entire launch
@@ -90,9 +92,15 @@ collect.py            collector + survival metrics (stdlib only)
 sample_input.json     bundled sample cohort (raw, API-shaped) for --sample
 .env.example          API key template (never commit a real .env)
 data/                 snapshots written by collect.py (latest.json, snapshots/)
-site/                 static site (index.html, app.js, style.css, data/)
+index.html            dashboard entry served at the site root
+site/                 static site assets (index.html, app.js, style.css, data/)
+screenshots/          dashboard screenshots
 ```
 
 ## Screenshots
 
-<!-- TODO before submission: add 2–4 screenshots / a GIF of the dashboard. -->
+![AfterLaunch dashboard — survival leaderboard and curves](screenshots/dashboard.svg)
+
+![Token table — alive/dead status per token](screenshots/tokens.svg)
+
+![Per-token drill-down — daily liquidity since launch](screenshots/token-drilldown.svg)

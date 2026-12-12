@@ -1,3 +1,6 @@
 .env
 data/live_history.json
 __pycache__/
+
+# Screenshots are published as SVG (text) wrappers; PNG sources stay local
+screenshots/*.png
